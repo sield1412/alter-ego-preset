@@ -1,0 +1,50 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Full license legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Summary of terms:
+- Share: Copy and redistribute the material in any medium or format.
+- Adapt: Remix, transform, and build upon the material.
+- Attribution: You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made.
+- NonCommercial: You may not use the material for commercial purposes.
+- ShareAlike: If you remix, transform, or build upon the material, you must
+  distribute your contributions under the same license as the original.
+
+------------------------------------------------------------------------
+Component Attribution & License Scope
+------------------------------------------------------------------------
+
+1. AD_for_Alter_Ego_Preset.js
+   - Derived from: "AD야 잠깐 와봐" (AD Get Over Here)
+   - Original author: Copyright (c) 2026 ohohodeathwa
+   - Upstream repository: https://github.com/ohohodeathwa/adgetoverhere
+   - License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)
+   - Changes made in this fork:
+     * Synced TAAH_TOGGLE_META with 13 preset toggle keys
+     * Added ARC_GUIDE_LD_TAAH_TAIL for Taah/LD macro-micro alignment
+     * Added isLdDirectiveMsg(m) strict check to prevent AD_GUIDE self-match bug
+     * Upgraded adjustBeforeLdDirective and insertOoc for AD/LD order invariance & Continue mode
+     * Improved Turn-1 LD live detection (ld_plugin:settings:v1 / default_guideline / pause)
+     * Updated //@name, //@display-name, //@version (1.0.0), and //@update-url to this repository
+
+2. LD_for_Alter_Ego_Preset.js
+   - Derived from: "LD야 꼴리게 해봐" (LD Make It Horny)
+   - Original author: ohohodeathwa (https://github.com/ohohodeathwa/ldmakeithorny)
+   - License: Distributed here under CC BY-NC-SA 4.0 (please verify upstream
+     repository license directly if redistributing separately; the upstream
+     URL was inaccessible during automated audit)
+   - Changes made in this fork:
+     * Added Taah integration mode (taahMode setting & ldSetTaah UI switch)
+     * Implemented 6-combo perspective lock (resolveTaahPerspective)
+     * Added peekAndMaybeStripTaahToggles, loadTaahToggles (gh:taahToggles + scriptstate fallback)
+     * Added buildTaahContextBlock and buildTaahDirectivePatch ([TAAH_HARMONY])
+     * Updated //@name, //@display-name, //@version (1.0.0), and //@update-url to this repository
+
+3. Alter_Ego_Preset_v1.0.json & Alter_Ego_Preset_Module_v1.0.risum
+   - Alter Ego Preset v1.0 & Display Core Module v1.0 (customized by sield1412)
+   - Alter_Ego_Preset_Module_v1.0_editDisplay.lua is an unpacked reference copy
+     of the Lua source inside the .risum module for readability and audit.
+   - License: CC BY-NC-SA 4.0 (unless superseded by any separate original
+     author license on base preset/module components).
